@@ -9,13 +9,13 @@ in public — one build a day, every repo CI-green.
 **AI infrastructure portfolio** — five services that together look like
 a small AI platform:
 
-- [ai-fastapi-docker-k8s](https://github.com/narendarcareer-netizen/ai-fastapi-docker-k8s) — containerized inference API with probes, metrics, and explain/batch endpoints
-- [aws-ai-infrastructure-terraform](https://github.com/narendarcareer-netizen/aws-ai-infrastructure-terraform) — VPC, EKS, IRSA roles, ECR, and an S3 model bucket in Terraform
-- [gpu-llm-inference-vllm](https://github.com/narendarcareer-netizen/gpu-llm-inference-vllm) — OpenAI-compatible gateway over vLLM with streaming and token metrics
-- [ai-infrastructure-monitoring](https://github.com/narendarcareer-netizen/ai-infrastructure-monitoring) — Prometheus scraping, alert rules, and a Grafana dashboard for inference services
-- [production-ai-platform](https://github.com/narendarcareer-netizen/production-ai-platform) — API-key auth, rate limiting, canary routing, and circuit breakers in front of model backends
+- [ai-fastapi-docker-k8s](https://github.com/narender-akireddy/ai-fastapi-docker-k8s) — containerized inference API with probes, metrics, and explain/batch endpoints
+- [aws-ai-infrastructure-terraform](https://github.com/narender-akireddy/aws-ai-infrastructure-terraform) — VPC, EKS, IRSA roles, ECR, and an S3 model bucket in Terraform
+- [gpu-llm-inference-vllm](https://github.com/narender-akireddy/gpu-llm-inference-vllm) — OpenAI-compatible gateway over vLLM with streaming and token metrics
+- [ai-infrastructure-monitoring](https://github.com/narender-akireddy/ai-infrastructure-monitoring) — Prometheus scraping, alert rules, and a Grafana dashboard for inference services
+- [production-ai-platform](https://github.com/narender-akireddy/production-ai-platform) — API-key auth, rate limiting, canary routing, and circuit breakers in front of model backends
 
-**[aws-roadmap](https://github.com/narendarcareer-netizen/aws-roadmap)** —
+**[aws-roadmap](https://github.com/narender-akireddy/aws-roadmap)** —
 AWS service by service, foundations to production. One service a day:
 a short lesson, a small tested build, a push. 16 services, finishing
 early January 2027.
