@@ -4,6 +4,8 @@ Backend Java engineer moving into AI infrastructure and platform
 engineering. I learn by building small, tested things and pushing them
 in public — one build a day, every repo CI-green.
 
+Portfolio: [narender-akireddy.github.io](https://narender-akireddy.github.io/)
+
 ### What I'm building
 
 **AI infrastructure portfolio** — five services that together look like
